@@ -54,3 +54,21 @@ Every repository in **AI Architect Studio** follows the Starlight estate enginee
 ---
 
 <sub>Maintained by <a href="https://github.com/frankxai">Frank Riemer (frankxai)</a> Â· Built on the <a href="https://github.com/Starlight-Intelligence-Systems/Starlight-Intelligence-System">Starlight Intelligence Protocol (SIP)</a></sub>
+
+---
+
+## Start here
+
+**New? Pick one thing and do it in five minutes.**
+
+- **Browse what's public** — the repositories below are organised by intent, not alphabet.
+- **Try one** — every project README states what it does, what it needs, and how to verify
+  it works. If one doesn't, that's a bug worth reporting.
+- **Ask or contribute** — open an issue with the template. Bounded, real work is labelled
+  `good first issue`, and issues get a reply within 72 hours.
+
+**Not sure where you fit?** Open an issue titled "where do I start" and describe what you
+are trying to do. That question is welcome, not noise.
+
+<sub>Part of the FrankX estate — AI architecture, agent skills, and creative systems, built so you can check the work. Front door: <a href="https://github.com/frankxai">github.com/frankxai</a></sub>
+
